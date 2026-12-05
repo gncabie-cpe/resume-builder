@@ -1,0 +1,6 @@
+# Generated resumes
+output/
+# Never commit a real profile; keep it outside this repo
+*-private.md
+master-profile.md
+node_modules/
